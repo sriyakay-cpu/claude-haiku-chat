@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -i:5000 -i:5001)",
+      "Bash(mkdir -p /Users/sriya/claude-haiku-chat/app/templates /Users/sriya/claude-haiku-chat/scripts /Users/sriya/claude-haiku-chat/data)",
+      "Bash(pip install *)",
+      "Bash(python -m venv .venv)",
+      "Bash(uv venv *)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -c \"from app import create_app; app = create_app\\(\\); print\\('OK —', [str\\(r\\) for r in app.url_map.iter_rules\\(\\)]\\)\")",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "/Users/sriya/claude-haiku-chat/app"
+    ]
+  }
+}
